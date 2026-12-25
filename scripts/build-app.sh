@@ -23,6 +23,7 @@ xcrun --sdk macosx swiftc \
     -o "$app/Contents/MacOS/RefreshSwitch"
 
 cp "$repo_root/Resources/Info.plist" "$app/Contents/Info.plist"
+cp "$repo_root/LICENSE" "$app/Contents/Resources/LICENSE.txt"
 printf 'APPL????' > "$app/Contents/PkgInfo"
 
 plutil -lint "$app/Contents/Info.plist" >/dev/null
